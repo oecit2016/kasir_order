@@ -1,0 +1,82 @@
+# =====================================
+# Laravel Default
+# =====================================
+
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/storage/pail
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.phpunit.cache
+/.zed
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Env files
+.env
+.env.local
+.env.*.backup
+.env.production
+.env.backup
+
+# Composer & NPM auth files
+/auth.json
+
+# =====================================
+# Laravel Logs & Cache
+# =====================================
+
+/storage/logs/*
+/bootstrap/cache/*.php
+/.phpunit.result.cache
+
+# =====================================
+# OS / Editor junk files
+# =====================================
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# =====================================
+# Firebase & Google Cloud Secrets
+# =====================================
+
+# Firebase Admin SDK keys
+*.serviceAccount.json
+*firebase-adminsdk-*.json
+
+# Folder khusus JSON credentials
+/json/*.json
+
+# Google Cloud credential files
+*.gcloud.json
+*.gcp.json
+*.google.json
+*.secret.json
+.gcloud/
+.gcp/
+
+# =====================================
+# Build & Assets
+# =====================================
+
+/public/build
+/public/hot
+
+# =====================================
+# Composer & npm lock (optional)
+# =====================================
+
+# uncomment kalau tidak mau commit lock file
+# composer.lock
+# package-lock.json
+# yarn.lock
+
